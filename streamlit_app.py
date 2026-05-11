@@ -46,7 +46,7 @@ def load_data_and_train():
     """Load Kaggle dataset + train model"""
     if os.path.exists("data/creditcard.csv"):
         df = pd.read_csv("data/creditcard.csv")
-        st.sidebar.success("✅ Kaggle Credit Card Dataset Loaded")
+        st.sidebar.success("✅ Credit Card Dataset Loaded")
     else:
         # Fallback demo data
         np.random.seed(42)
