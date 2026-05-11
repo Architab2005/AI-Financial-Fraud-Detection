@@ -101,17 +101,6 @@ Techniques Applied:
 
 ---
 
-## 📈 Future Enhancements
-
-- Deep Learning fraud detection
-- Real-time API integration
-- Live transaction monitoring
-- Database connectivity
-- Cloud deployment
-- Explainable AI (XAI)
-
----
-
 ## 📜 License
 
 This project is licensed under the MIT License.
