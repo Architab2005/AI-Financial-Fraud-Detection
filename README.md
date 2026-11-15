@@ -51,4 +51,12 @@ streamlit run streamlit_app.py
 ## 📝 Author
 
 **Archita B**  
-B.Tech CSE '26 | Business & Technology Enthusiast
+MBA'28 | B.Tech CSE '26 | Business & Technology Enthusiast
+
+## 📄 License
+
+This project is licensed under the **Apache License 2.0**.
+
+Copyright © 2026 Archita B
+
+See the [LICENSE](LICENSE) file for full license details.
